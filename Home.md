@@ -1,1 +1,3 @@
-# this is the home page 
+This is my new page
+home page
+title 
