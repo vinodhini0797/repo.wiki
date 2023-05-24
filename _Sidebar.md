@@ -1,7 +1,7 @@
 ## Purchase order 
-unit
-categories
-products
+* unit
+* categories
+* products
 ## Quotation 
-add quotation 
-add quotation supplier amount 
+* add quotation 
+* add quotation supplier amount 
