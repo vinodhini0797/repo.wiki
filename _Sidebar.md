@@ -1,3 +1,0 @@
-## purchase
-* store stock
-* view
